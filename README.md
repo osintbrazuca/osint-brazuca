@@ -2954,6 +2954,9 @@ Verificação de reputação e histórico de domínios brasileiros.
     - https://scanmalware.com/
     - Busca avançada: `domain:*.br`
 
+- **Scanify** - Verifica links, arquivos e IPs: segue a cadeia de redirecionamentos, checa idade do domínio, certificado TLS e imitações de marcas, e dá um veredito (permitir, revisar ou bloquear) com os motivos
+    - https://scanify.to/
+
 ### Shodan: Busca de Servidores Brasileiro
 Shodan é um mecanismo de pesquisa que permite encontrar dispositivos conectados à Internet no Brasil.
 
